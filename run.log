@@ -1,0 +1,15 @@
+2026-02-27 15:16:21,343 - INFO - --- Job Started: Version v1 ---
+2026-02-27 15:16:21,343 - INFO - Config loaded: seed=42, window=5
+2026-02-27 15:16:21,343 - INFO - Reading input file: data.csv
+2026-02-27 15:16:21,357 - INFO - Detected single-column quoted CSV structure. Splitting...
+2026-02-27 15:16:21,370 - INFO - Rows loaded: 10000
+2026-02-27 15:16:22,389 - INFO - Calculating rolling mean (window=5)...
+2026-02-27 15:16:22,409 - INFO - Generating binary signal...
+2026-02-27 15:16:22,489 - INFO - Job completed successfully. signal_rate=0.4989, latency=1135ms
+2026-02-27 15:27:36,756 - INFO - === Job Started ===
+2026-02-27 15:27:36,757 - INFO - Config loaded and validated: seed=42, window=5, version=v1
+2026-02-27 15:27:36,797 - INFO - Rows loaded: 10000
+2026-02-27 15:27:36,797 - INFO - Starting processing step: Rolling mean calculation
+2026-02-27 15:27:38,179 - INFO - Starting processing step: Signal generation
+2026-02-27 15:27:38,292 - INFO - Metrics summary: signal_rate=0.4989, latency=1503ms, rows=10000
+2026-02-27 15:27:38,293 - INFO - Job end: Status=success
